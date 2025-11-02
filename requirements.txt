@@ -1,0 +1,13 @@
+pydantic-settings
+fastapi
+uvicorn
+debugpy
+opencv-python
+uuid
+pymongo
+Werkzeug
+pydantic
+ultralytics
+supabase
+python-multipart
+numpy
